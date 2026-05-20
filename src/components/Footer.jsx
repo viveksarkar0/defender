@@ -9,9 +9,43 @@ function Footer() {
         
         {/* Column 1: About */}
         <div>
-          <h3 className="text-primary" style={{ fontFamily: 'var(--font-heading)', fontWeight: '800', letterSpacing: '1px', marginBottom: '1rem' }}>THE DEFENDERS</h3>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1.2rem' }}>
+            <img 
+              src="/logo.png" 
+              alt="Satya Brothers Security Logo" 
+              style={{ 
+                height: '45px', 
+                width: 'auto', 
+                objectFit: 'contain',
+                borderRadius: '4px',
+                border: '1px solid rgba(197, 160, 89, 0.3)',
+                padding: '1px'
+              }} 
+            />
+            <div style={{ display: 'flex', flexDirection: 'column', lineHeight: '1.1' }}>
+              <span style={{ 
+                fontFamily: 'var(--font-heading)', 
+                fontSize: '1.15rem', 
+                fontWeight: '800', 
+                color: '#fff', 
+                letterSpacing: '0.5px' 
+              }}>
+                SATYA BROTHERS
+              </span>
+              <span style={{ 
+                fontFamily: 'var(--font-heading)',
+                fontSize: '0.6rem', 
+                fontWeight: '600', 
+                color: 'var(--color-accent)', 
+                letterSpacing: '2.5px', 
+                textTransform: 'uppercase' 
+              }}>
+                SECURITY
+              </span>
+            </div>
+          </div>
           <p className="text-muted" style={{ fontSize: '0.95rem', marginBottom: '1.5rem', lineHeight: '1.8' }}>
-            Providing top-tier security services with 11+ years of trusted excellence. We protect what matters most to you, with uncompromising dedication.
+            Satya Brothers Sareni Pvt. Ltd. provides premier security solutions, elite manned guarding, and advanced security intelligence with 11+ years of trusted excellence.
           </p>
           <div style={{ display: 'flex', gap: '1.5rem' }}>
             <a href="#" style={{ color: 'var(--color-text-muted)' }}><Facebook size={22} /></a>
@@ -37,7 +71,7 @@ function Footer() {
           <ul className="text-muted" style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem' }}>
             <li style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
               <MapPin size={22} color="var(--color-accent)" style={{ flexShrink: 0 }} />
-              <span style={{ fontSize: '0.95rem', lineHeight: '1.5' }}>123 Security Lane, Defense City, DC 45678</span>
+              <span style={{ fontSize: '0.95rem', lineHeight: '1.5' }}>Satya Complex, Sareni, Lalganj Road, Raebareli, UP - 229215</span>
             </li>
             <li style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
               <Phone size={20} color="var(--color-accent)" style={{ flexShrink: 0 }} />
@@ -45,7 +79,7 @@ function Footer() {
             </li>
             <li style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
               <Mail size={20} color="var(--color-accent)" style={{ flexShrink: 0 }} />
-              <span style={{ fontSize: '0.95rem' }}>info@thedefenders.co.in</span>
+              <span style={{ fontSize: '0.95rem' }}>info@satyabrothers.co.in</span>
             </li>
           </ul>
         </div>
@@ -54,7 +88,7 @@ function Footer() {
 
       {/* Copyright Bar */}
       <div className="container" style={{ borderTop: '1px solid rgba(255,255,255,0.05)', marginTop: '4rem', paddingTop: '2rem', textAlign: 'center', color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
-        <p>&copy; {new Date().getFullYear()} The Defenders. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Satya Brothers Sareni Pvt. Ltd. All rights reserved.</p>
       </div>
     </footer>
   );

@@ -17,9 +17,9 @@ function About() {
   return (
     <div className="page-container">
       <Hero 
-        title="About The Defenders"
+        title="About Satya Brothers"
         subtitle="Home / About Us"
-        description="The Defenders was founded with a single mission: to provide unparalleled security services that give our clients total peace of mind. We believe that safety is not a luxury, but a fundamental right."
+        description="Satya Brothers Security was founded with a single mission: to provide unparalleled security services that give our clients total peace of mind. We believe that safety is not a luxury, but a fundamental right."
       />
 
       {/* 2. Our Story / Introduction */}
@@ -34,10 +34,10 @@ function About() {
           >
             <SectionHeading subtitle="Who We Are" title="11+ Years of Uncompromising Security" />
             <p className="text-muted" style={{ marginBottom: '1.5rem', fontSize: '1.1rem' }}>
-              The Defenders was founded with a single mission: to provide unparalleled security services that give our clients total peace of mind. We believe that safety is not a luxury, but a fundamental right.
+              Satya Brothers Security (Satya Brothers Sareni Pvt. Ltd.) was founded with a single mission: to provide unparalleled security services that give our clients total peace of mind. We believe that safety is not a luxury, but a fundamental right.
             </p>
             <p className="text-muted" style={{ marginBottom: '2rem' }}>
-              Over the past decade, we have grown from a small local agency into a nationwide leader in security solutions. Our team consists of former military personnel, elite law enforcement officers, and technology experts who bring unmatched dedication to every assignment.
+              Over the past decade, we have grown from a small dedicated regional security provider in UP into a premier nationwide leader in manned guarding and electronic security. Our team consists of highly vetted professionals, seasoned field officers, and electronic surveillance specialists who bring absolute vigilance and commitment to every assignment.
             </p>
             <div style={{ display: 'flex', gap: '3rem' }}>
               <div>
@@ -63,6 +63,21 @@ function About() {
               alt="Security Team" 
               style={{ width: '100%', borderRadius: '8px', position: 'relative', zIndex: 1, boxShadow: '0 20px 40px rgba(0,0,0,0.3)' }} 
             />
+            {/* Logo Watermark Badge Overlay */}
+            <div className="glass-panel" style={{
+              position: 'absolute',
+              top: '20px',
+              right: '20px',
+              padding: '0.8rem',
+              display: 'flex',
+              alignItems: 'center',
+              background: 'rgba(7, 7, 9, 0.8)',
+              border: '1px solid rgba(255,255,255,0.1)',
+              borderRadius: '4px',
+              zIndex: 2
+            }}>
+              <img src="/logo.png" alt="Satya Brothers Security Logo" style={{ height: '50px', width: 'auto' }} />
+            </div>
           </motion.div>
         </div>
       </section>
@@ -117,24 +132,24 @@ function About() {
             <div style={{ width: '220px', height: '220px', margin: '0 auto 1.5rem auto', borderRadius: '50%', overflow: 'hidden', border: '1px solid var(--color-accent)' }}>
               <img src="/guard.png" alt="CEO" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
             </div>
-            <h3 className="heading-md" style={{ marginBottom: '0.2rem' }}>Marcus Wright</h3>
-            <p className="text-accent">Founder & CEO</p>
+            <h3 className="heading-md" style={{ marginBottom: '0.2rem' }}>Satya Prakash Singh</h3>
+            <p className="text-accent">Founder & Managing Director</p>
           </motion.div>
 
           <motion.div variants={fadeUp} className="text-center">
             <div style={{ width: '220px', height: '220px', margin: '0 auto 1.5rem auto', borderRadius: '50%', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.2)' }}>
               <img src="/guard.png" alt="COO" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
             </div>
-            <h3 className="heading-md" style={{ marginBottom: '0.2rem' }}>Sarah Jenkins</h3>
-            <p className="text-accent">Chief of Operations</p>
+            <h3 className="heading-md" style={{ marginBottom: '0.2rem' }}>Aditya Singh</h3>
+            <p className="text-accent">Director of Command Operations</p>
           </motion.div>
 
           <motion.div variants={fadeUp} className="text-center">
             <div style={{ width: '220px', height: '220px', margin: '0 auto 1.5rem auto', borderRadius: '50%', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.2)' }}>
               <img src="/guard.png" alt="CTO" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
             </div>
-            <h3 className="heading-md" style={{ marginBottom: '0.2rem' }}>David Chen</h3>
-            <p className="text-accent">Director of Electronic Security</p>
+            <h3 className="heading-md" style={{ marginBottom: '0.2rem' }}>Vikramaditya Singh</h3>
+            <p className="text-accent">Director of Electronic Intelligence</p>
           </motion.div>
 
         </motion.div>

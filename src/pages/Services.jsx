@@ -146,9 +146,11 @@ function Services() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
+          style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}
         >
+          <img src="/logo.png" alt="Satya Brothers Security Logo" style={{ height: '80px', width: 'auto', marginBottom: '2rem', filter: 'drop-shadow(0 10px 20px rgba(197,160,89,0.25))' }} />
           <h2 className="heading-lg" style={{ marginBottom: '1.5rem' }}>Need a Custom Security Solution?</h2>
-          <p className="text-muted" style={{ fontSize: '1.2rem', marginBottom: '2.5rem' }}>Contact us today for a free threat assessment.</p>
+          <p className="text-muted" style={{ fontSize: '1.2rem', marginBottom: '2.5rem' }}>Contact Satya Brothers today for a free threat assessment.</p>
           <Link to="/contact" className="btn btn-primary">Contact Our Experts</Link>
         </motion.div>
       </section>

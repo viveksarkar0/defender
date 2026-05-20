@@ -45,7 +45,7 @@ function Contact() {
                 </div>
                 <div>
                   <h4 className="heading-md" style={{ fontSize: '1.2rem', marginBottom: '0.2rem' }}>Headquarters</h4>
-                  <p className="text-muted">123 Security Lane, Defense City, DC 45678</p>
+                  <p className="text-muted">Satya Complex, Sareni, Lalganj Road, Raebareli, UP - 229215</p>
                 </div>
               </div>
 
@@ -65,7 +65,7 @@ function Contact() {
                 </div>
                 <div>
                   <h4 className="heading-md" style={{ fontSize: '1.2rem', marginBottom: '0.2rem' }}>Encrypted Email</h4>
-                  <p className="text-muted">operations@thedefenders.co.in</p>
+                  <p className="text-muted">operations@satyabrothers.co.in</p>
                 </div>
               </div>
             </div>

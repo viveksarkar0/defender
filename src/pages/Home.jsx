@@ -98,8 +98,31 @@ function Home({ onOpenQuote }) {
               width: '100%', height: '600px', backgroundColor: 'var(--color-bg-tertiary)', borderRadius: '8px',
               backgroundImage: 'url("/guard.png")', backgroundSize: 'cover', backgroundPosition: 'center',
               boxShadow: '0 20px 40px rgba(0,0,0,0.3)',
-              border: '1px solid rgba(255,255,255,0.05)'
-            }}></div>
+              border: '1px solid rgba(255,255,255,0.05)',
+              position: 'relative'
+            }}>
+              {/* Floating Rebranded Badge Overlay */}
+              <div className="glass-panel" style={{
+                position: 'absolute',
+                bottom: '30px',
+                left: '30px',
+                right: '30px',
+                padding: '1.5rem',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '1rem',
+                background: 'rgba(7, 7, 9, 0.85)',
+                border: '1px solid var(--color-accent)',
+                boxShadow: '0 15px 30px rgba(0,0,0,0.5)',
+                borderRadius: '4px'
+              }}>
+                <img src="/logo.png" alt="Satya Brothers Security Logo" style={{ height: '55px', width: 'auto', borderRadius: '4px' }} />
+                <div>
+                  <h4 style={{ margin: 0, fontSize: '1rem', fontWeight: '800', color: '#fff', letterSpacing: '0.5px' }}>SATYA BROTHERS</h4>
+                  <p className="text-accent" style={{ margin: 0, fontSize: '0.75rem', fontWeight: '600', letterSpacing: '1.5px', textTransform: 'uppercase' }}>Government Vetted & Certified</p>
+                </div>
+              </div>
+            </div>
           </motion.div>
         </div>
       </section>
@@ -145,7 +168,7 @@ function Home({ onOpenQuote }) {
                 <Star fill="currentColor" size={18} /><Star fill="currentColor" size={18} /><Star fill="currentColor" size={18} /><Star fill="currentColor" size={18} /><Star fill="currentColor" size={18} />
               </div>
               <p style={{ fontSize: '1.1rem', fontStyle: 'italic', marginBottom: '2rem', lineHeight: '1.8' }}>
-                "The Defenders handled the security for our annual summit flawlessly. Absolute professionals from start to finish."
+                "Satya Brothers Security handled the security for our annual summit flawlessly. Absolute professionals from start to finish."
               </p>
               <div className="flex-center" style={{ justifyContent: 'flex-start', gap: '1rem' }}>
                 <div style={{ width: '50px', height: '50px', borderRadius: '50%', background: 'linear-gradient(135deg, #333, #000)', border: '1px solid var(--color-accent)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold' }}>JS</div>

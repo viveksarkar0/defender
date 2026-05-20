@@ -19,9 +19,42 @@ function Header({ onOpenQuote }) {
       <div className="container flex-between">
         
         {/* LOGO */}
-        <div className="logo">
-          <Link to="/" style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', fontWeight: '800', color: '#fff', letterSpacing: '1px' }}>
-            THE <span className="text-primary">DEFENDERS</span>
+        <div className="logo" style={{ display: 'flex', alignItems: 'center' }}>
+          <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+            <img 
+              src="/logo.png" 
+              alt="Satya Brothers Security Logo" 
+              style={{ 
+                height: '42px', 
+                width: 'auto', 
+                objectFit: 'contain',
+                borderRadius: '4px',
+                border: '1px solid rgba(197, 160, 89, 0.3)',
+                padding: '1px',
+                backgroundColor: 'rgba(7, 7, 9, 0.8)'
+              }} 
+            />
+            <div style={{ display: 'flex', flexDirection: 'column', lineHeight: '1.1' }}>
+              <span style={{ 
+                fontFamily: 'var(--font-heading)', 
+                fontSize: '1.25rem', 
+                fontWeight: '800', 
+                color: '#fff', 
+                letterSpacing: '0.5px' 
+              }}>
+                SATYA BROTHERS
+              </span>
+              <span style={{ 
+                fontFamily: 'var(--font-heading)',
+                fontSize: '0.65rem', 
+                fontWeight: '600', 
+                color: 'var(--color-accent)', 
+                letterSpacing: '3.2px', 
+                textTransform: 'uppercase' 
+              }}>
+                SECURITY
+              </span>
+            </div>
           </Link>
         </div>
 
